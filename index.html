@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paws & Play Dog Shelter</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" integrity="sha512-9usAa10IRO0HhonpyAIVpjrylPvoDwiPUiKdWk5t3PyolY1cOd4DSE0Ga+ri4AuTroPR5aQvXU9xC6qOPnzFeg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container header-content">
+            <div class="logo">
+                <i class="fas fa-paw"></i> Paws & Play
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#dogs">Our Dogs</a></li>
+                    <li><a href="#donate">Donate</a></li>
+                    <li><button id="volunteer-btn" class="btn-primary">Volunteer</button></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container hero-content">
+            <div class="hero-text">
+                <h1>Find Your New Best Friend</h1>
+                <p>Giving every dog a second chance at happiness. Come meet our furry friends today!</p>
+                <a href="#dogs" class="btn-primary">Meet the Dogs</a>
+            </div>
+            <div class="hero-image">
+                <!-- Placeholder for Hero Image -->
+                <div class="placeholder-img">🐶</div>
+            </div>
+        </div>
+        <div class="wave-bottom">
+            <svg viewBox="0 0 1440 320" xmlns="http://www.w3.org/2000/svg">
+                <path fill="#ffffff" fill-opacity="1" d="M0,96L48,112C96,128,192,160,288,160C384,160,480,128,576,112C672,96,768,96,864,112C960,128,1056,160,1152,160C1248,160,1344,128,1392,112L1440,96L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats">
+        <div class="container">
+            <h2>Our Impact</h2>
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <span class="stat-number" data-target="1200">0</span>
+                    <span class="stat-label">Dogs Adopted</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="5">0</span>
+                    <span class="stat-label">Years Open</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="50">0</span>
+                    <span class="stat-label">Active Volunteers</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Adopt Section -->
+    <section class="why-adopt">
+        <div class="container">
+            <h2>Why Adopt?</h2>
+            <div class="reasons-grid">
+                <div class="reason-card">
+                    <div class="emoji-icon">❤️</div>
+                    <h3>Unconditional Love</h3>
+                    <p>Experience the purest form of love and loyalty from a rescue dog.</p>
+                </div>
+                <div class="reason-card">
+                    <div class="emoji-icon">🏠</div>
+                    <h3>Save a Life</h3>
+                    <p>By adopting, you're giving a deserving animal a second chance.</p>
+                </div>
+                <div class="reason-card">
+                    <div class="emoji-icon">kq</div>
+                    <h3>Perfect Match</h3>
+                    <p>We work hard to match you with a dog that fits your lifestyle perfectly.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dogs Sections -->
+    <section id="dogs" class="dogs-section">
+        <div class="container">
+            <h2>Meet Our Dogs</h2>
+            
+            <div class="dog-category">
+                <h3>Small Friends</h3>
+                <div class="dog-grid" id="small-dogs">
+                    <!-- Dog cards will be injected via JS -->
+                </div>
+            </div>
+
+            <div class="dog-category">
+                <h3>Medium Companions</h3>
+                <div class="dog-grid" id="medium-dogs">
+                    <!-- Dog cards will be injected via JS -->
+                </div>
+            </div>
+
+            <div class="dog-category">
+                <h3>Large & Lovable</h3>
+                <div class="dog-grid" id="large-dogs">
+                    <!-- Dog cards will be injected via JS -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How to Reserve & About Us -->
+    <section class="info-section">
+        <div class="container info-grid">
+            <div class="info-block" id="reserve">
+                <h2>How to Reserve</h2>
+                <ol>
+                    <li>Browse our available dogs above.</li>
+                    <li>Click "Meet Me" on a dog's profile.</li>
+                    <li>Fill out the reservation form.</li>
+                    <li>Our team will contact you to schedule a visit!</li>
+                </ol>
+            </div>
+            <div class="info-block" id="about">
+                <h2>About Us</h2>
+                <p>Paws & Play was founded in 2020 with a simple mission: to find loving homes for every stray in our town. We believe every tail wags a story, and we're here to help write the happy ending.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Volunteer Popup Modal -->
+    <div id="volunteer-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h2>Join Our Team!</h2>
+            <p>We'd love to have you help out at the shelter.</p>
+            <form id="volunteer-form">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <textarea placeholder="Why do you want to volunteer?" rows="4" required></textarea>
+                <button type="submit" class="btn-primary">Send Application</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer id="donate">
+        <div class="container footer-content">
+            <div class="footer-col">
+                <h3>Paws & Play</h3>
+                <p>123 Puppy Lane, Barktown, CA 90210</p>
+                <p>Main Office: (555) 123-4567</p>
+            </div>
+            <div class="footer-col">
+                <h3>Donate</h3>
+                <p>Your contributions help us keep tails wagging.</p>
+                <button class="btn-secondary">Donate Now</button>
+            </div>
+            <div class="footer-col">
+                <h3>Connect</h3>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Paws & Play Dog Shelter. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
